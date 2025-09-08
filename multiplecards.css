@@ -1,0 +1,164 @@
+main
+{
+    height:calc(100vh - 10px);
+    border: 3px solid black;
+    margin: 10px;
+    background-color:ghostwhite;
+    border-radius: 10px;
+    border-style:solid;
+
+} 
+
+nav
+{
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+   
+   margin-top: 110px;
+}
+
+#heading
+{
+    text-align: center;
+    font-size: 30px;
+}
+
+#card1
+{
+    height: 300px;
+    width: 150px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    height:300px;
+    width:200px;
+    font-size: 20px;
+  
+    background-image: url(https://cdn.kastatic.org/ka-perseus-images/ce64dc2a4868d0b23d636c1b6f6bb4dd317a4003.jpg);
+    background-size: 60%;
+    background-position: center;
+    border-radius: 10px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+}
+
+#card2
+{
+    height: fit-content;
+    width: 150px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    height:300px ;
+    width:200px;
+    font-size: 20px;
+    font-size: 20px;
+
+    background-image: url(https://media-cdn.tripadvisor.com/media/photo-s/1a/16/0f/e7/fb-img-1574272754895.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+}
+
+#card3
+{
+    height: 150px;
+    width: 150px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    height:300px;
+    width:200px;
+    font-size: 20px;
+  
+    background-image: url(https://housing.com/news/wp-content/uploads/2023/08/Best-places-to-view-sunset-in-Mumbai-02.png);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+}
+
+#card4
+{
+    height: 150px;
+    width: 150px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    height:300px ;
+    width:200px;
+    font-size: 20px;
+ 
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPPEPlBvut63TbXF-_a5Ec-StuSA8LQNBhUgmrBBS84Q9I-hfttVBBUSdXhz3gPMizlKk&usqp=CAU);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+}
+
+#card5
+{
+    height: 150px;
+    width: 150px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    height:300px ;
+    width:200px;
+    font-size: 20px;
+ 
+    background-image: url(https://i.redd.it/konkan-railways-is-beautiful-v0-fhugqok9c28d1.jpg?width=1536&format=pjpg&auto=webp&s=c04044e7aea0cb86b10b852a9e24590da45b3839);
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+}
+
+button
+{
+    padding: 4px 6px;
+  background-color:rgb(30, 27, 27);
+  color:white;
+  border: none;
+  border-radius: 15px;
+  font-size: medium;
+  font-size: 12px;
+
+    
+}
+
+button
+{
+    transition: 0.2s;
+}
+
+button:hover
+{
+    padding:8px 16px;
+    background-color: rgba(250, 247, 247, 0.445);
+    color:white;
+}
+
+
+

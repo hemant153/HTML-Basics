@@ -1,0 +1,75 @@
+*
+{
+    margin: 0; /* margin zero means by default it will give 0px margin */
+    padding: 0; /* padding zero means by default it will give 0px padding */
+    box-sizing:border-box; /* ? */
+}
+
+body
+{
+    background-color:rgb(170, 197, 230);
+    color: black;
+    font-family: sans-serif;
+}
+
+nav
+{
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px; /* 10px-top and bottom, 20p-left and right */
+    column-gap: 10px;
+}
+
+#Logosection
+{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+
+#Logosection img
+{
+    height: 50px;
+}
+
+#Searchbox
+{
+    width: 45%;
+    
+    display: flex;
+    column-gap: 10px;
+}
+
+#Searchbox input
+{
+    padding: 8px 12px;
+    border: 1px solid gray;
+    border-radius: 7px;
+    width: 100%;
+}
+
+#Searchbox button
+{
+  padding: 8px 12px;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 6px;
+}
+
+nav ul
+{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-self:center;
+    column-gap: 20px;
+}
+
+
+
+
+

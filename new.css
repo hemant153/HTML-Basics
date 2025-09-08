@@ -1,0 +1,70 @@
+h1
+{
+   color:rgb(239, 239, 58);
+   background-color:teal;
+   font-size: 50px;
+   text-align: center;
+   font-family: sans-serif;
+
+   padding: 10px;
+   margin: 50px;
+
+
+}
+
+p
+{
+  font-size: 50px;
+  text-align: center;
+  color:rgb(219, 42, 72)
+
+}
+
+#Myid
+{
+   color:green;
+   font-size: 50px;
+   font-family: cursive;
+   text-align: center;
+   text-decoration: underline;
+}
+
+#Myid2
+{
+  text-align: left;
+}
+
+#Myid3
+{
+    text-align: right;
+
+
+}
+
+
+
+
+
+body
+{
+  color: white;
+  font-family:cursive;
+}
+
+#Box
+{
+  height: 500px;
+  width: 800px;
+  color: white;
+  font-size: x-large;
+  
+  
+  
+  
+  background-image: url(https://wallpaperaccess.com/full/59110.png);
+  background-size: cover;
+  background-position: center;
+
+
+}
+

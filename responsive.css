@@ -1,0 +1,76 @@
+*
+{
+
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body
+{
+  background-color: rgb(109, 109, 125);
+  color: black;
+  font-family: sans-serif;
+}
+
+main
+{
+   display: flex; 
+   flex-wrap: wrap;
+   align-items: center;
+   
+   row-gap: 20px;
+   column-gap: 30px;
+
+   padding: 10px;
+
+}
+
+.card
+{
+   background-color:ghostwhite;
+   color:black;
+   border-radius: 11px;
+   height: fit-content;  /* fit content is the imp property.This property helps to keep size of card according to  the content when
+                            the height of content changes frequently to give responsiveness to the page */
+   padding-bottom: 10px;
+   
+   overflow: hidden;
+
+   flex: 1; /* agar do cards ki jagah nahi hai par , ek card se thodi jada jagah hai to wo ek card puri jagah leke fel jayega
+               agar tin cards ki jagah nahi hai par do cards se thodi si jada jagah hai to wo dono cards thodi thodi jada jagah leke fel jayege */
+   min-width: 380px;
+}
+
+.card img
+{
+   height: 60%;
+   width: 100%;
+   object-fit: cover;
+
+}
+
+.card h2
+{
+   margin-top: 7px;
+   margin-left: 8px;
+}
+
+.card p
+{
+  margin-top: 8px;
+  margin-left: 10px;
+
+}
+
+.card button
+{
+  padding: 8px 17px;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 30px;
+  margin-left: 10px;
+  margin-top: 7px;
+
+}

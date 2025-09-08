@@ -1,0 +1,69 @@
+*
+{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+body
+{
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+
+main
+{
+    border: 3px solid white;
+    height: 650px;
+
+    display: flex;
+    /*align-items: stretch;    stretch only works when we don't give height in the child */
+    align-items: center;
+    justify-content: space-evenly ;
+
+    /* when we use flex and want to make page responsive it becomes mess, means when we shrink the
+     page the content also shrinks therefore to avoid this problem we use wrap property. In wrap the 
+     if the content does'nt found space it will come down */
+     flex-wrap: wrap; 
+
+    /* now if we want that the content should adjust size according to the space, then we'll give min-width
+     and flex:1; to the child with the appropriate gap */
+
+     gap: 20px; 
+}
+
+.Card
+{
+    height: 180px;
+    width: 170px;
+    background-color: teal;
+    border: 1px solid red;
+
+    min-width: 170px ;
+    flex: 1; 
+    
+}
+
+nav
+{
+    border: 3px solid white;
+    height: 800px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly ;
+    flex-direction: column;
+
+     /* justify content works in main axis and alighn item works in cross axis
+     In case of flex direction column main axis is horixontal axis(|) and cross axis is verticle axis(->) */
+ 
+}
+
+.Card2
+{ 
+    height: 180px;
+    width: 170px;
+    background-color: teal;
+    border: 1px solid red;   
+}

@@ -1,0 +1,66 @@
+body
+{
+    background-color:rgb(211, 229, 237);
+    color: black;
+    font-family: sans-serif;
+}
+
+#Main
+{
+
+    height: 600px;
+    width: 450px;
+    background-color: white;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+#Firstdiv
+{
+  height: 400px;
+  background-color: white;
+  
+  background-image: url(https://i.pinimg.com/originals/76/8b/22/768b228e0d0ea7cf343e1dedfb4ddd6e.gif);
+  background-position: center;
+  background-size: cover;
+}
+
+
+
+#Seconddiv
+{  
+  height: 200px;
+  background-color:rgba(17, 174, 17, 0.808);
+}
+
+input
+{
+  padding: 10px 20px;
+}
+
+form
+{
+  padding-top: 20px;
+}
+
+
+#Btn1
+{
+  padding: 8px 16px;
+  background-color:rgb(241, 46, 46);
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+
+  
+
+#Btn2
+{
+  padding: 8px 16px;
+  background-color: rgb(1,231,252);
+  color:black;
+  border: none;
+  border-radius: 10px;
+}
+

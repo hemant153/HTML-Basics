@@ -1,0 +1,258 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body
+{
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+
+/* 
+  ------------Measuring units-----------
+  1. Absolute Units:
+    a.px(pixel) --> 1/96 in
+    b.pt(points) --> 1/72 in
+    c.pc(pixa)--> 1/6 in
+    d.in(inch) --> 2.45 cm
+    e.cm(centimeter) --> 10mm
+    f.mm(milimeter) --> 1/10 cm
+
+  2. Relative Units:
+    a.%(percentage) --> Calculated by parent
+    b.vw(viewport width) --> 50vw means 50% of pages width /   25vw means 25% of pages width
+    c.vh(viewport height) --> 60vh means 60% of pages height / 5vh means 5% of pages height
+    d.vmax --> 5ovmax means between height and width of parent which is greater  at the current time, it will varry from that
+    e.vmin--> 5ovmin means between height and width of parent which is smaller at the current time, it will varry from that
+    f.em --> suppose we make a main and a box in it.Now if gave anything in box as 2em then if box has 
+             font of itself of size 30px then 2em=2*30px, otherwise 2em will be calculated according to parents(mains) fontsize
+    g.rem --> 1 rem is equal to thr font size of the root element (page)         
+ */
+
+ #Main1
+ {
+   height: 400px;
+   width: 800px;
+   background-color: white;
+
+   display: flex;
+   align-items: center;
+
+ }
+
+ #Box1
+ {
+  height: 200px;
+  width: 400px;
+  background-color: teal; 
+}
+
+/* since we use pixels(absolute unit) in this , it is no responsive.
+  To make it responsive we have to use relative units  */
+
+
+
+  /* --------------------------------------------------------------------------------------------- */
+
+   
+/* percent(%) */
+  #Main2
+ {
+   height: 400px;
+   width: 50%; /* Here 50% means 50% percent of Parents width (pages width)*/
+   background-color: white;
+
+   display: flex;
+   align-items: center;
+
+ }
+
+ #Box2
+ {
+  height: 200px;
+  width: 50%; /* Here 50% means 50% percent of Parents width (Mains width)*/
+  background-color: teal; 
+ }
+
+
+/* ------------------------------------------------------------------------------------------------- */
+
+
+/* viewport-width(vw) */
+#Main3
+ {
+   height: 400px;
+   width: 50%; /* Here 50% means 50% percent of Parents width (pages width)*/
+   background-color: white;
+
+   display: flex;
+   align-items: center;
+ }
+
+ #Box3
+ {
+  height: 200px;
+  width: 60vw; /* 60vw means 60% of page.vw and vh works with respect to the page. */
+  background-color: teal; 
+}
+
+
+/* --------------------------------------------------------------------------------------------------- */
+
+
+/* percent(%) */
+/* In Main4 ,Main5 and Main6 only font-size is changed */
+#Main4
+ {
+   height: 400px;
+   width: 50%; /* Here 50% means 50% percent of Parents width (pages width)*/
+   background-color: white;
+   color: black;
+   margin: 100px auto;      /*what is meaning of auto?  */
+   font-size: 50%;  /* font size 50% means 50% of its parents font size.since parent(body) has no font by default it will be 16px
+                      s0 50%= 8px */
+
+   display: flex;
+   align-items: center;
+   justify-content: center;
+ }
+
+
+/* -------------------------------------------------------------------------------------------------- */
+
+/* vw */
+ #Main5
+ {
+   height: 400px;
+   width: 50%; 
+   background-color: white;
+   color: black;
+   margin: 100px auto;      
+   font-size: 5vw; /* font size 50vw means 50% of parents width(bodys width) */
+
+   display: flex;
+   align-items: center;
+   justify-content: center;
+ }
+
+
+
+ /* ----------------------------------------------------------------------------------------------- */
+
+
+/* vmax */
+ #Main6
+ {
+   height: 400px;
+   width: 50%; 
+   background-color: white;
+   color: black;
+   margin: 100px auto;      
+   font-size: 5vmax; /* font size 50max means  between height and width of parent which
+                        is greater  at the current time, it will varry from that */
+
+   display: flex;
+   align-items: center;
+   justify-content: center;
+ }
+
+
+ /* ---------------------------------------------------------------------------------------------------- */
+
+
+/* em */
+ #Main7
+ {
+   height: 400px;
+   width: 400px; 
+   background-color: white;
+   color: black;
+   margin: 100px auto;      
+   
+
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+ }
+
+ #Box7
+ {
+  height: 200px;
+  width: 10em;  /* width equals to 10em means 10*fontsize of font in itself or in its parent
+                    Here it or its parent both have no font so by default it is 16px,so 10em=10*16px=16px 
+                       Also if we give fontsize=20px in Box then width would be 10*20px */
+  background-color: teal; 
+  color: white;
+
+  display: flex;
+  align-items: center;
+   justify-content: center;                /* E.g 2rem=2*font size written in root element (code written in *)         */
+}
+
+
+/* ------------------------------------------------------------------------------------------------- */
+
+
+#Main8
+ {
+   height: 50vh;
+   width: 50vw; 
+   font-size: 2vw;
+   background-color: white;
+   color: black;
+   margin: 100px auto;      
+   
+
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+ }
+
+ #Box8
+ {
+  font-size: 2em;  /*  2em means 2*fontsize of parent Here2em=2*2vw=4vw*/
+   height: 5em;   /* here 5em=5*2vw=10vw */
+   width: 5em;  
+  
+  background-color: teal; 
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* purpose of using em is that we can connect one element with other to make pages responsive  */
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+

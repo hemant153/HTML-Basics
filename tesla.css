@@ -1,0 +1,86 @@
+main
+{
+    background-color: white;
+    color:black;
+    height: calc(100vh - 10px);
+
+   /* background-image: url(https://images5.alphacoders.com/112/thumbbig-1128986.webp);*/
+   /* background-image: url(https://www.oly.com.au/novated-lease/media_1fe9ce8c382e0dd12a0f85206393c3e94791cd503.png?width=750&format=png&optimize=medium); */
+   background-image: url(https://electrek.co/wp-content/uploads/sites/3/2022/01/Tesla-hero-Model-3-Y-S.jpg?quality=82&strip=all&w=1600);
+    background-position: ;
+    background-size: ;
+
+}
+
+nav
+{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+
+
+
+#upperbuttons
+{
+    list-style: none;
+    display: flex;
+    align-items: start;
+    justify-content: space-evenly;
+    column-gap: 30px;
+    margin-top:1px ;
+    font-size: 19px;
+}
+
+
+
+#icons
+{
+  list-style: none;
+
+  display: flex;
+  align-items: start;
+  justify-content: space-evenly;
+  column-gap: 25px;
+  margin-right: 20px;
+  
+}
+nav:first-child
+{
+    margin-top: 26px;
+    font-size: 17px;
+    margin-left: 20px;
+
+
+}
+
+span
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    margin-top: 30px;
+}
+
+span div h1
+{
+    font-size: 50px;
+}
+
+button
+{
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+    border: none;
+    padding-left: 70px;
+    padding-right: 70px;
+    margin-bottom: 50px;
+
+}
+
+
